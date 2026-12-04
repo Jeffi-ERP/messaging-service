@@ -31,6 +31,7 @@ Then follow [Set up the workspace](https://github.com/Jeffi-ERP/.github/blob/mai
 
 | Stage | Check | Command (from the workspace root) |
 |---|---|---|
+| PR checks (after `ok-to-test`) | Conventions | `node scripts/check-conventions.mjs --repo messaging-service` |
 | PR checks (after `ok-to-test`) | Lint | `npx eslint --no-eslintrc -c .eslintrc.services.cjs --ext .ts messaging-service/src` |
 | PR checks (after `ok-to-test`) | Type check | `npm --prefix messaging-service run typecheck` |
 | PR checks (after `ok-to-test`) | Unit tests | `npm --prefix messaging-service test` |
