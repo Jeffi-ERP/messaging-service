@@ -1256,7 +1256,7 @@
 {"relation":"imports","context":"import","confidence":"EXTRACTED","source_location":"L2","source":"providers_senders","target":"src_cipher_decrypttoken","source_file":"messaging-service/src/providers/senders.ts"},
 {"relation":"imports","context":"import","confidence":"EXTRACTED","source_location":"L1","source":"providers_senders","target":"src_db_db","source_file":"messaging-service/src/providers/senders.ts"},
 {"relation":"inherits","context":"type","confidence":"EXTRACTED","source_location":"L21","source":"providers_senders_tenantsender","target":"providers_senders_senderoverride","source_file":"messaging-service/src/providers/senders.ts"},
-{"relation":"calls","context":"call","confidence":"EXTRACTED","source_location":"L64","source":"providers_senders_tenantsender","target":"src_cipher_decrypttoken","source_file":"messaging-service/src/providers/senders.ts"},
+{"relation":"calls","context":"call","confidence":"EXTRACTED","source_location":"L66","source":"providers_senders_tenantsender","target":"src_cipher_decrypttoken","source_file":"messaging-service/src/providers/senders.ts"},
 {"relation":"imports_from","context":"import","confidence":"EXTRACTED","source_location":"L3","source":"providers_twilio","target":"providers_senders","source_file":"messaging-service/src/providers/twilio.ts"},
 {"relation":"imports","context":"import","confidence":"EXTRACTED","source_location":"L3","source":"providers_twilio","target":"providers_senders_senderoverride","source_file":"messaging-service/src/providers/twilio.ts"},
 {"relation":"contains","confidence":"EXTRACTED","source_location":"L79","source":"providers_twilio","target":"providers_twilio_callbacksenabled","source_file":"messaging-service/src/providers/twilio.ts"},
